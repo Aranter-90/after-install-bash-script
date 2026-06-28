@@ -124,7 +124,6 @@ echo "   sudo apt install ufw"
 echo "   sudo ufw allow OpenSSH"
 echo "   sudo ufw enable"
 echo ""
-echo "Скрипт сохранён. Можешь выкладывать на GitHub."
 
 # Добавляем полезные алиасы новому пользователю
 cat >> /home/"$USERNAME"/.bashrc << 'EOF'
